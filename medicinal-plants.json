@@ -1,0 +1,327 @@
+[
+  {
+    "name": "Tulsi",
+    "botanical": "Ocimum tenuiflorum",
+    "types": "Rama Tulsi; Krishna Tulsi; Vana Tulsi",
+    "soil": "Loamy or sandy-loam, well-drained",
+    "water": "Moderate; avoid waterlogging",
+    "climate": "Warm, sunny",
+    "season": "Warm season; locally timed"
+  },
+  {
+    "name": "Aloe vera",
+    "botanical": "Aloe vera (Aloe barbadensis)",
+    "types": "Aloe barbadensis Miller; Aloe chinensis; Aloe arborescens",
+    "soil": "Sandy or sandy-loam, very well-drained",
+    "water": "Low; drought tolerant once established",
+    "climate": "Warm, dry, sunny",
+    "season": "Warm season; avoid frost"
+  },
+  {
+    "name": "Ashwagandha",
+    "botanical": "Withania somnifera",
+    "types": "Jawahar Ashwagandha-20; JA-134; Poshita",
+    "soil": "Light sandy-loam, well-drained",
+    "water": "Low to moderate; avoid standing water",
+    "climate": "Warm, dry",
+    "season": "Rainy-season sowing in suitable regions"
+  },
+  {
+    "name": "Neem",
+    "botanical": "Azadirachta indica",
+    "types": "Indian neem; Azadirachta indica var. siamensis",
+    "soil": "Well-drained loam or sandy-loam",
+    "water": "Low to moderate once established",
+    "climate": "Hot tropical/subtropical",
+    "season": "Plant at onset of rains"
+  },
+  {
+    "name": "Turmeric",
+    "botanical": "Curcuma longa",
+    "types": "Lakadong; Alleppey Supreme; Salem; Pratibha",
+    "soil": "Fertile, organic-rich loam",
+    "water": "High and evenly moist; drainage essential",
+    "climate": "Warm, humid",
+    "season": "Usually before/with monsoon"
+  },
+  {
+    "name": "Ginger",
+    "botanical": "Zingiber officinale",
+    "types": "Nadia; Suprabha; Himagiri; Varada",
+    "soil": "Rich, loose, well-drained loam",
+    "water": "High; steady moisture, no waterlogging",
+    "climate": "Warm, humid, partial shade",
+    "season": "Usually pre-monsoon/monsoon"
+  },
+  {
+    "name": "Lemongrass",
+    "botanical": "Cymbopogon spp.",
+    "types": "Krishna; Cauvery; Pragati; Praman",
+    "soil": "Well-drained sandy-loam to loam",
+    "water": "Moderate; tolerate short dry spells",
+    "climate": "Warm, sunny",
+    "season": "Rainy season where suitable"
+  },
+  {
+    "name": "Mint",
+    "botanical": "Mentha spp.",
+    "types": "Kosi; Shivalik; Himalaya; Gomti",
+    "soil": "Moist, fertile loam",
+    "water": "Moderate to high; keep evenly moist",
+    "climate": "Cool to mild; sun/partial shade",
+    "season": "Cool season in hot regions"
+  },
+  {
+    "name": "Vetiver",
+    "botanical": "Chrysopogon zizanioides",
+    "types": "KS-1; Sugandha-1; Dharini",
+    "soil": "Wide range; well-drained soil preferred",
+    "water": "Moderate while establishing; drought tolerant later",
+    "climate": "Warm tropical/subtropical",
+    "season": "Rainy season"
+  },
+  {
+    "name": "Brahmi",
+    "botanical": "Bacopa monnieri",
+    "types": "Bacopa monnieri; Centella asiatica (Indian pennywort is a different species)",
+    "soil": "Moist loam or wetland-edge soil",
+    "water": "High; consistently moist",
+    "climate": "Warm, humid",
+    "season": "Warm/wet season"
+  },
+  {
+    "name": "Amla",
+    "botanical": "Phyllanthus emblica",
+    "types": "NA-7; NA-10; Krishna; Kanchan",
+    "soil": "Well-drained loam; tolerates varied soils",
+    "water": "Low to moderate once established",
+    "climate": "Tropical/subtropical",
+    "season": "Plant during rainy season"
+  },
+  {
+    "name": "Shatavari",
+    "botanical": "Asparagus racemosus",
+    "types": "Asparagus racemosus; Asparagus adscendens (different species)",
+    "soil": "Sandy-loam, well-drained",
+    "water": "Moderate; avoid waterlogging",
+    "climate": "Warm tropical/subtropical",
+    "season": "Rainy season"
+  },
+  {
+    "name": "Giloy",
+    "botanical": "Tinospora cordifolia",
+    "types": "Tinospora cordifolia; Tinospora sinensis (different species)",
+    "soil": "Well-drained loam",
+    "water": "Moderate; support vine, avoid waterlogging",
+    "climate": "Warm tropical",
+    "season": "Rainy season"
+  },
+  {
+    "name": "Kalmegh",
+    "botanical": "Andrographis paniculata",
+    "types": "Andrographis paniculata",
+    "soil": "Well-drained loam or sandy-loam",
+    "water": "Moderate; regular moisture",
+    "climate": "Warm, humid",
+    "season": "Monsoon season"
+  },
+  {
+    "name": "Senna",
+    "botanical": "Senna alexandrina",
+    "types": "Cassia angustifolia; Cassia acutifolia (synonym/related trade usage; verify seed identity)",
+    "soil": "Sandy-loam, well-drained",
+    "water": "Low to moderate",
+    "climate": "Warm, dry",
+    "season": "Rainy season in suitable dry areas"
+  },
+  {
+    "name": "Isabgol",
+    "botanical": "Plantago ovata",
+    "types": "Gujarat Isabgol-1; Gujarat Isabgol-2; RI-89",
+    "soil": "Light, well-drained loam",
+    "water": "Low to moderate; avoid excess rain",
+    "climate": "Cool, dry season",
+    "season": "Winter/rabi season in suitable regions"
+  },
+  {
+    "name": "Moringa",
+    "botanical": "Moringa oleifera",
+    "types": "PKM-1; PKM-2; ODC-3",
+    "soil": "Well-drained sandy-loam/loam",
+    "water": "Low to moderate; drought tolerant once established",
+    "climate": "Warm tropical/subtropical",
+    "season": "Rainy season or irrigated planting window"
+  },
+  {
+    "name": "Sarpagandha",
+    "botanical": "Rauvolfia serpentina",
+    "types": "Rauvolfia serpentina; Rauvolfia tetraphylla (different species)",
+    "soil": "Moist, fertile loam with drainage",
+    "water": "Moderate; avoid drought and waterlogging",
+    "climate": "Warm, humid; partial shade",
+    "season": "Rainy season"
+  },
+  {
+    "name": "Safed Musli",
+    "botanical": "Chlorophytum borivilianum",
+    "types": "Chlorophytum borivilianum; C. arundinaceum (different species)",
+    "soil": "Loose, fertile, well-drained sandy-loam",
+    "water": "Moderate; even moisture, no waterlogging",
+    "climate": "Warm, humid",
+    "season": "Monsoon season"
+  },
+  {
+    "name": "Stevia",
+    "botanical": "Stevia rebaudiana",
+    "types": "Stevia rebaudiana; cultivated lines vary",
+    "soil": "Well-drained loam, slightly acidic to neutral",
+    "water": "Moderate; consistent moisture",
+    "climate": "Mild-warm; protect from extreme heat/frost",
+    "season": "Planting window varies by region"
+  },
+  {
+    "name": "Haritaki",
+    "botanical": "Terminalia chebula",
+    "types": "Terminalia chebula",
+    "soil": "Well-drained loam to lateritic soils",
+    "water": "Low to moderate once established",
+    "climate": "Tropical/subtropical",
+    "season": "Plant at onset of rains"
+  },
+  {
+    "name": "Bibhitaki",
+    "botanical": "Terminalia bellirica",
+    "types": "Terminalia bellirica",
+    "soil": "Deep, well-drained loam",
+    "water": "Low to moderate once established",
+    "climate": "Tropical/subtropical",
+    "season": "Plant at onset of rains"
+  },
+  {
+    "name": "Arjuna",
+    "botanical": "Terminalia arjuna",
+    "types": "Terminalia arjuna",
+    "soil": "Deep, moist, well-drained alluvial/loamy soil",
+    "water": "Moderate; likes moisture but needs drainage",
+    "climate": "Warm tropical",
+    "season": "Rainy season; tree requires space"
+  },
+  {
+    "name": "Bael",
+    "botanical": "Aegle marmelos",
+    "types": "Aegle marmelos",
+    "soil": "Well-drained loam; tolerates some dryness",
+    "water": "Low to moderate once established",
+    "climate": "Warm tropical/subtropical",
+    "season": "Rainy season"
+  },
+  {
+    "name": "Shankhpushpi",
+    "botanical": "Convolvulus pluricaulis / Evolvulus alsinoides",
+    "types": "Convolvulus pluricaulis; Evolvulus alsinoides (different species)",
+    "soil": "Well-drained sandy-loam",
+    "water": "Low to moderate",
+    "climate": "Warm, sunny",
+    "season": "Warm/rainy season, depending on species"
+  },
+  {
+    "name": "Jatamansi",
+    "botanical": "Nardostachys jatamansi",
+    "types": "Nardostachys jatamansi",
+    "soil": "Cool, humus-rich, well-drained mountain soil",
+    "water": "Moderate; moist but not waterlogged",
+    "climate": "Cool high-altitude conditions",
+    "season": "Local high-altitude season; conservation rules apply"
+  },
+  {
+    "name": "Mulethi",
+    "botanical": "Glycyrrhiza glabra",
+    "types": "Glycyrrhiza glabra",
+    "soil": "Deep, fertile, well-drained loam",
+    "water": "Moderate; moisture during growth",
+    "climate": "Warm temperate to subtropical",
+    "season": "Region-specific; often cool-season planting"
+  },
+  {
+    "name": "Rosemary",
+    "botanical": "Salvia rosmarinus",
+    "types": "Rosemary (Salvia rosmarinus; formerly Rosmarinus officinalis)",
+    "soil": "Sandy-loam, well-drained",
+    "water": "Low to moderate; let soil dry between watering",
+    "climate": "Mild, sunny, dry-air conditions",
+    "season": "Avoid extreme heat/rainy waterlogging"
+  },
+  {
+    "name": "Chamomile",
+    "botanical": "Matricaria chamomilla / Chamaemelum nobile",
+    "types": "German chamomile; Roman chamomile (different species)",
+    "soil": "Light, well-drained soil",
+    "water": "Low to moderate",
+    "climate": "Cool, sunny",
+    "season": "Cool season"
+  },
+  {
+    "name": "Eucalyptus",
+    "botanical": "Eucalyptus spp.",
+    "types": "Eucalyptus globulus; Eucalyptus citriodora (citriodora often classified as Corymbia citriodora)",
+    "soil": "Well-drained soil; species-specific",
+    "water": "Moderate while establishing",
+    "climate": "Species- and region-dependent",
+    "season": "Planting season varies; check local ecological suitability"
+  },
+  {
+    "name": "Cinnamon",
+    "botanical": "Cinnamomum verum / C. cassia",
+    "types": "Ceylon cinnamon; Cassia cinnamon (different species)",
+    "soil": "Deep, fertile, well-drained loam",
+    "water": "Moderate; humid conditions",
+    "climate": "Warm, humid tropical",
+    "season": "Rainy season"
+  },
+  {
+    "name": "Cardamom",
+    "botanical": "Elettaria cardamomum",
+    "types": "Malabar; Mysore; Vazhukka (cultivated types)",
+    "soil": "Humus-rich forest loam, well-drained",
+    "water": "High; regular moisture",
+    "climate": "Warm, humid, shade",
+    "season": "Rainy season; needs suitable humid microclimate"
+  },
+  {
+    "name": "Black pepper",
+    "botanical": "Piper nigrum",
+    "types": "Panniyur-1; Panniyur-5; Panniyur-8",
+    "soil": "Fertile, organic-rich, well-drained loam",
+    "water": "High; regular moisture, no waterlogging",
+    "climate": "Warm, humid, partial shade/support",
+    "season": "Rainy season"
+  },
+  {
+    "name": "Clove",
+    "botanical": "Syzygium aromaticum",
+    "types": "Syzygium aromaticum",
+    "soil": "Deep, fertile, well-drained loam",
+    "water": "High while young; regular moisture",
+    "climate": "Warm, humid tropical",
+    "season": "Rainy season; long-term tree crop"
+  },
+  {
+    "name": "Nutmeg",
+    "botanical": "Myristica fragrans",
+    "types": "Myristica fragrans",
+    "soil": "Deep, fertile, well-drained loam",
+    "water": "High while young; regular moisture",
+    "climate": "Warm, humid tropical",
+    "season": "Rainy season; long-term tree crop"
+  },
+  {
+    "name": "Thuthuvalai",
+    "botanical": "Solanum trilobatum (commonly identified as Thuthuvalai; verify locally)",
+    "types": "Local varieties; cultivar information not verified",
+    "soil": "Well-drained soil",
+    "water": "Moderate; avoid waterlogging",
+    "climate": "Warm tropical conditions",
+    "season": "Planting season varies by local climate",
+    "uses": "Traditionally used in South Indian cooking, especially in soups and chutneys. Leaves are also used in folk practices; these uses are not proven medical treatments."
+  }
+]
